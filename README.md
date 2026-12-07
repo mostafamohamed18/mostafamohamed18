@@ -1,23 +1,67 @@
-<h1 align="center">Hi 👋, I'm Mostafa</h1>
-<h3 align="center">A passionate DevOps Engineer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mostafamohamed18&label=Profile%20views&color=0e75b6&style=flat" alt="mostafamohamed18" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mostafamohamed18" alt="mostafamohamed18" /></a> </p>
-
-- 📫 How to reach me **https://www.linkedin.com/in/mostafa-mohamed-ali9/**
-
-- ⚡ Fun fact **I love cats and shawerma**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/mostafa.mohamed18" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mostafa.mohamed18" height="30" width="40" /></a>
-<a href="https://www.behance.net/mostafamohamedali" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="mostafamohamedali" height="30" width="40" /></a>
+<!-- Header banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Mostafa%20Mohamed&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DevOps%20Engineer%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20CI%2FCD%20%E2%80%A2%20Middleware&descAlignY=58&descSize=16" alt="Mostafa Mohamed" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9FD9&center=true&vCenter=true&width=600&lines=Automating+the+boring+stuff+%E2%9A%99%EF%B8%8F;Shipping+with+GitLab+%7C+Azure+DevOps+%7C+Jenkins;Running+workloads+on+Kubernetes+%26+OpenShift;Certified+Kubernetes+Administrator+(CKA)" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mostafamohamed18&show_icons=true&locale=en&layout=compact" alt="mostafamohamed18" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mostafa-mohamed-ali9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/mostafa.mohamed18"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.behance.net/mostafamohamedali"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mostafamohamed18&label=Profile%20views&color=2c5364&style=for-the-badge" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mostafamohamed18&show_icons=true&locale=en" alt="mostafamohamed18" /></p>
+---
+
+### 👋 About me
+
+```yaml
+name: Mostafa Mohamed
+role: DevOps Engineer — Middleware & Application Operations @ Telecom Egypt
+location: Cairo, Egypt 🇪🇬
+certifications:
+  - Certified Kubernetes Administrator (CKA) — 2026
+focus:
+  - CI/CD pipelines (GitLab, Azure DevOps, Jenkins)
+  - Kubernetes & OpenShift operations
+  - Automation with Ansible, Python & Bash
+  - Integration platforms (IBM App Connect, DataPower, Kafka)
+currently_learning: [Terraform, AWS]
+fun_fact: "I love cats 🐱 and shawerma 🌯"
+```
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,bash,python,ansible,terraform&theme=dark" alt="Infra" /><br/>
+  <img src="https://skillicons.dev/icons?i=gitlab,azure,jenkins,git,githubactions&theme=dark" alt="CI/CD" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,nginx,grafana,prometheus,kafka,mysql,postman&theme=dark" alt="Cloud & tools" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM%20DataPower-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM DataPower" />
+  <img src="https://img.shields.io/badge/IBM%20App%20Connect-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM App Connect" />
+  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift" />
+  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server" />
+</p>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mostafamohamed18&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=mostafamohamed18&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mostafamohamed18&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
+</p>
